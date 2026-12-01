@@ -1,0 +1,99 @@
+{
+  "purpose": {
+    "jaccard": 0.0733,
+    "n_chunks": 16,
+    "n_table_chunks": 0,
+    "best_chunk": "",
+    "bert_f1": 0.8276,
+    "bert_p": 0.8567,
+    "bert_r": 0.8005
+  },
+  "scope": {
+    "jaccard": 0.0504,
+    "n_chunks": 16,
+    "n_table_chunks": 0,
+    "best_chunk": "",
+    "bert_f1": 0.8207,
+    "bert_p": 0.8361,
+    "bert_r": 0.8058
+  },
+  "acronyms": {
+    "jaccard": 0.0415,
+    "n_chunks": 16,
+    "n_table_chunks": 2,
+    "best_chunk": "",
+    "bert_f1": 0.8164,
+    "bert_p": 0.8393,
+    "bert_r": 0.7948
+  },
+  "references": {
+    "jaccard": 0.0467,
+    "n_chunks": 16,
+    "n_table_chunks": 0,
+    "best_chunk": "",
+    "bert_f1": 0.79,
+    "bert_p": 0.7868,
+    "bert_r": 0.7931
+  },
+  "procedure": {
+    "jaccard": 0.0932,
+    "n_chunks": 16,
+    "n_table_chunks": 0,
+    "best_chunk": "",
+    "bert_f1": 0.8439,
+    "bert_p": 0.8484,
+    "bert_r": 0.8394
+  },
+  "equipment": {
+    "jaccard": 0.0706,
+    "n_chunks": 16,
+    "n_table_chunks": 0,
+    "best_chunk": "",
+    "bert_f1": 0.7882,
+    "bert_p": 0.7719,
+    "bert_r": 0.8052
+  },
+  "personnel": {
+    "jaccard": 0.0641,
+    "n_chunks": 16,
+    "n_table_chunks": 1,
+    "best_chunk": "",
+    "bert_f1": 0.8415,
+    "bert_p": 0.8546,
+    "bert_r": 0.8289
+  },
+  "quality": {
+    "jaccard": 0.1143,
+    "n_chunks": 16,
+    "n_table_chunks": 2,
+    "best_chunk": "",
+    "bert_f1": 0.8285,
+    "bert_p": 0.8344,
+    "bert_r": 0.8227
+  },
+  "health_safety": {
+    "jaccard": 0.0614,
+    "n_chunks": 16,
+    "n_table_chunks": 4,
+    "best_chunk": "",
+    "bert_f1": 0.8448,
+    "bert_p": 0.8794,
+    "bert_r": 0.8128
+  },
+  "other": {
+    "jaccard": 0.0739,
+    "n_chunks": 16,
+    "n_table_chunks": 0,
+    "best_chunk": "",
+    "bert_f1": 0.8574,
+    "bert_p": 0.8818,
+    "bert_r": 0.8343
+  },
+  "_summary": {
+    "avg_jaccard": 0.0689,
+    "avg_bert_f1": 0.8259,
+    "embedding_model": "all-MiniLM-L12-v2",
+    "llm_model": "llama-3.3-70b-versatile (Groq)",
+    "n_sections": 10
+  }
+}
